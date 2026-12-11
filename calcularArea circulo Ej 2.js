@@ -24,7 +24,7 @@ function pedirRadio() {
     }
 
     const area = calcularArea(radio);
-    console.log(El área del círculo es: ${area.toFixed(2)});
+    console.log(`El área del círculo es: ${area.toFixed(2)}`);
     rl.close();
   });
 }
